@@ -1,0 +1,1 @@
+print('"Hello "Python" World!\nThis is on a new line.This is a tab →\t<-after tab.')
